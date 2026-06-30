@@ -1,0 +1,30 @@
+[
+  {
+    "date": "2026-06-15",
+    "zone": "Centro",
+    "temperature": 28.5,
+    "humidity": 45,
+    "wind": 12
+  },
+  {
+    "date": "2026-06-16",
+    "zone": "Carabanchel",
+    "temperature": 32.0,
+    "humidity": 40,
+    "wind": 15
+  },
+  {
+    "date": "2026-06-17",
+    "zone": "Vallecas",
+    "temperature": 41.5,
+    "humidity": 30,
+    "wind": 8
+  },
+  {
+    "date": "2026-06-03",
+    "zone": "orcasitas",
+    "temperature": 32.0,
+    "humidity": 40.0,
+    "wind": 20.0
+  }
+]
